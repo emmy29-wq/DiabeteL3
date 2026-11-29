@@ -1,0 +1,18 @@
+test_age (test_predict.TestCodage.test_age) ... ok
+test_age_invalide (test_predict.TestCodage.test_age_invalide) ... ok
+test_alcool (test_predict.TestCodage.test_alcool) ... ok
+test_codes (test_predict.TestCodage.test_codes) ... ok
+test_imc (test_predict.TestCodage.test_imc) ... ok
+test_imc_invalide (test_predict.TestCodage.test_imc_invalide) ... ok
+test_reponse_inconnue_bloquee (test_predict.TestCodage.test_reponse_inconnue_bloquee) ... ok
+test_seuil (test_predict.TestCodage.test_seuil) ... ok
+test_unites (test_predict.TestCodage.test_unites) ... ok
+test_artefact (test_predict.TestIntegration.test_artefact) ... ok
+test_coherence_profils_reference (test_predict.TestIntegration.test_coherence_profils_reference) ... ok
+test_empreinte_alteree (test_predict.TestIntegration.test_empreinte_alteree) ... ok
+test_monotonie_attendue (test_predict.TestIntegration.test_monotonie_attendue) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.339s
+
+OK
