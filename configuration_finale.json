@@ -1,0 +1,25 @@
+{
+    "modele": "LightGBM | Sans correction",
+    "scenario": "Toutes_variables",
+    "variables": [
+        "HighBP",
+        "HighChol",
+        "CholCheck",
+        "HvyAlcoholConsump",
+        "Sex",
+        "Age",
+        "GenHlth",
+        "Income",
+        "BMI"
+    ],
+    "nombre_variables": 9,
+    "nombre_questions": 10,
+    "seuil": 0.0809822237820454,
+    "rappel_minimum_cible": 0.9,
+    "rappel_oof": 0.9000247551013191,
+    "precision_oof": 0.25365279964917176,
+    "AP_oof": 0.4300870244839657,
+    "calibration_explicite": false,
+    "definition_cible": "Diabète déclaré (Diabetes_binary = 1) ; prédiabète codé 0",
+    "date_verrouillage": "2026-11-29 20:08"
+}
