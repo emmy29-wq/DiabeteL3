@@ -1,0 +1,10 @@
+N°,Variable,Nombre_reponses,Dependance_soins_anterieurs,Adaptation_contextuelle_majeure,Question_provisoire,Catégorie
+1,HighBP,1,True,False,Un médecin vous a-t-il déjà dit que votre tension artérielle était élevée ?,Dépend des soins antérieurs
+2,HighChol,1,True,False,Un médecin vous a-t-il déjà dit que votre cholestérol était élevé ?,Dépend des soins antérieurs
+3,CholCheck,1,True,False,Avez-vous fait contrôler votre cholestérol au cours des 5 dernières années ?,Dépend des soins antérieurs
+4,HvyAlcoholConsump,1,False,False,Buvez-vous plus de 14 verres (homme) ou 7 verres (femme) d'alcool par semaine ?,Question simple
+5,Sex,1,False,False,Quel est votre sexe ?,Question simple
+6,Age,1,False,False,Quel âge avez-vous ?,Question simple
+7,GenHlth,1,False,False,"Diriez-vous que votre santé est excellente, très bonne, bonne, passable ou mauvaise ?",Question simple
+8,Income,1,False,True,Quel est le revenu annuel de votre ménage ?,Adaptation contextuelle
+9,BMI,2,False,False,Quel est votre poids ? Quelle est votre taille ?,Question simple

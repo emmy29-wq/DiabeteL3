@@ -1,0 +1,22 @@
+test_interface_questionnaire_complet (test_app.TestInterface.test_interface_questionnaire_complet) ... 2026-12-16 04:11:28.932 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_age (test_predict.TestCodage.test_age) ... ok
+test_age_invalide (test_predict.TestCodage.test_age_invalide) ... ok
+test_alcool (test_predict.TestCodage.test_alcool) ... ok
+test_codes (test_predict.TestCodage.test_codes) ... ok
+test_imc (test_predict.TestCodage.test_imc) ... ok
+test_imc_invalide (test_predict.TestCodage.test_imc_invalide) ... ok
+test_reponse_inconnue_bloquee (test_predict.TestCodage.test_reponse_inconnue_bloquee) ... ok
+test_seuil (test_predict.TestCodage.test_seuil) ... ok
+test_unites (test_predict.TestCodage.test_unites) ... ok
+test_artefact (test_predict.TestIntegration.test_artefact) ... ok
+test_coherence_profils_reference (test_predict.TestIntegration.test_coherence_profils_reference) ... ok
+test_empreinte_alteree (test_predict.TestIntegration.test_empreinte_alteree) ... ok
+test_manifeste_absent (test_predict.TestIntegration.test_manifeste_absent) ... ok
+test_manifeste_incomplet (test_predict.TestIntegration.test_manifeste_incomplet) ... ok
+test_monotonie_attendue (test_predict.TestIntegration.test_monotonie_attendue) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 8.779s
+
+OK
